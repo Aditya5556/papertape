@@ -2,13 +2,24 @@
 
 <p align="center">
   <a href="https://papertape.org">
-    <img src="https://papertape.org/og-card.png?v=5" alt="PaperTape — 100% Browser-Local File Studio (0 Bytes Uploaded)" width="100%" />
+    <img src="https://papertape.org/og-card.png?v=6" alt="PaperTape — 100% Browser-Local File Studio (0 Bytes Uploaded)" width="100%" />
   </a>
 </p>
 
-**[PaperTape](https://papertape.org)** is a free, 100% browser-local file studio built with WebAssembly, HTML5 Canvas, `pdf-lib`, `PDF.js`, and WebCodecs. Every file is processed strictly inside your browser tab — **0 bytes uploaded to any server**, no sign-up, and zero watermarks.
+**[PaperTape](https://papertape.org)** is a free suite of **149 100%-local browser tools** for PDF, OCR, image, and media workflows — built with WebAssembly, HTML5 Canvas, `pdf-lib`, `PDF.js`, and WebCodecs. Every file is processed strictly inside your browser tab — **0 bytes uploaded to any server**, `100/100/100/100` Mobile PageSpeed, no sign-up, and zero watermarks.
 
 > **Verify live:** Open DevTools → **Network tab** on any tool (or visit [papertape.org/security](https://papertape.org/security)) to confirm zero file bytes leave your device.
+
+---
+
+## Wave 4 — New Local Studios
+
+- **[Handwriting Notebook PDF Generator](https://papertape.org/tools/handwriting-notebook-pdf-generator)** — 8 natural handwriting fonts, ruled/Cornell/grid or custom paper photo, multiply-blend diagrams & multi-page PDF export
+- **[Mermaid Diagram to 4x PNG, Vector SVG & PDF](https://papertape.org/tools/mermaid-diagram-to-png-svg-pdf)** — Flowcharts, Sequence, ER, State & Gantt diagrams exported at 4x Retina locally
+- **[Quotation, Purchase Order (PO) & Delivery Challan PDF](https://papertape.org/tools/quotation-po-delivery-challan-pdf)** — 3-in-1 B2B billing studio with logo upload & multi-currency tax math
+- **[EPUB to Print-Ready PDF Converter](https://papertape.org/tools/epub-to-pdf-converter)** — Pure-JS EPUB unpacker with chapter selection & A4/Letter/6x9 book layout
+- **[LaTeX Equation to Vector SVG & 4x PNG](https://papertape.org/tools/latex-equation-to-svg-png)** — Self-contained vector SVG glyph paths & transparent 4x PNGs for slides and papers
+- **[Color Palette & WCAG 2.1 / APCA Contrast Studio](https://papertape.org/tools/color-palette-wcag-contrast-studio)** — WCAG AA/AAA + APCA contrast with 1-click Auto-Fix, Tailwind 50–950 ramps & image palette extractor
 
 ---
 
@@ -33,7 +44,7 @@
 - **[HEIC to JPG / PNG / PDF Converter](https://papertape.org/tools/heic-to-jpg-png-pdf-converter)** — Batch convert iPhone photos locally
 - **[Video Compressor (Discord / WhatsApp)](https://papertape.org/tools/video-compressor-discord-whatsapp)** & **[Bank Statement PDF to Excel/CSV](https://papertape.org/tools/bank-statement-pdf-to-excel-csv)**
 
-Explore the full catalog at **[papertape.org/tools](https://papertape.org/tools)**.
+Explore the full catalog of **149 100%-local browser tools** at **[papertape.org/tools](https://papertape.org/tools)**.
 
 ---
 
